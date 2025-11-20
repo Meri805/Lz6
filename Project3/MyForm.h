@@ -64,17 +64,17 @@ namespace Project3 {
 		{
 			this->tabControl1 = (gcnew System::Windows::Forms::TabControl());
 			this->tabPage1 = (gcnew System::Windows::Forms::TabPage());
-			this->tabPage2 = (gcnew System::Windows::Forms::TabPage());
-			this->dataGridView1 = (gcnew System::Windows::Forms::DataGridView());
 			this->button1 = (gcnew System::Windows::Forms::Button());
-			this->button2 = (gcnew System::Windows::Forms::Button());
-			this->textBox1 = (gcnew System::Windows::Forms::TextBox());
-			this->textBox2 = (gcnew System::Windows::Forms::TextBox());
+			this->dataGridView1 = (gcnew System::Windows::Forms::DataGridView());
+			this->tabPage2 = (gcnew System::Windows::Forms::TabPage());
 			this->dataGridView2 = (gcnew System::Windows::Forms::DataGridView());
+			this->textBox2 = (gcnew System::Windows::Forms::TextBox());
+			this->textBox1 = (gcnew System::Windows::Forms::TextBox());
+			this->button2 = (gcnew System::Windows::Forms::Button());
 			this->tabControl1->SuspendLayout();
 			this->tabPage1->SuspendLayout();
-			this->tabPage2->SuspendLayout();
 			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->dataGridView1))->BeginInit();
+			this->tabPage2->SuspendLayout();
 			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->dataGridView2))->BeginInit();
 			this->SuspendLayout();
 			// 
@@ -101,6 +101,26 @@ namespace Project3 {
 			this->tabPage1->Text = L"tabPage1";
 			this->tabPage1->UseVisualStyleBackColor = true;
 			// 
+			// button1
+			// 
+			this->button1->Font = (gcnew System::Drawing::Font(L"Microsoft Uighur", 15.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
+				static_cast<System::Byte>(0)));
+			this->button1->Location = System::Drawing::Point(259, 370);
+			this->button1->Name = L"button1";
+			this->button1->Size = System::Drawing::Size(127, 51);
+			this->button1->TabIndex = 1;
+			this->button1->Text = L"Обчислити";
+			this->button1->UseVisualStyleBackColor = true;
+			this->button1->Click += gcnew System::EventHandler(this, &MyForm::button1_Click);
+			// 
+			// dataGridView1
+			// 
+			this->dataGridView1->ColumnHeadersHeightSizeMode = System::Windows::Forms::DataGridViewColumnHeadersHeightSizeMode::AutoSize;
+			this->dataGridView1->Location = System::Drawing::Point(68, 6);
+			this->dataGridView1->Name = L"dataGridView1";
+			this->dataGridView1->Size = System::Drawing::Size(508, 343);
+			this->dataGridView1->TabIndex = 0;
+			// 
 			// tabPage2
 			// 
 			this->tabPage2->Controls->Add(this->dataGridView2);
@@ -115,25 +135,29 @@ namespace Project3 {
 			this->tabPage2->Text = L"tabPage2";
 			this->tabPage2->UseVisualStyleBackColor = true;
 			// 
-			// dataGridView1
+			// dataGridView2
 			// 
-			this->dataGridView1->ColumnHeadersHeightSizeMode = System::Windows::Forms::DataGridViewColumnHeadersHeightSizeMode::AutoSize;
-			this->dataGridView1->Location = System::Drawing::Point(68, 6);
-			this->dataGridView1->Name = L"dataGridView1";
-			this->dataGridView1->Size = System::Drawing::Size(508, 343);
-			this->dataGridView1->TabIndex = 0;
+			this->dataGridView2->ColumnHeadersHeightSizeMode = System::Windows::Forms::DataGridViewColumnHeadersHeightSizeMode::AutoSize;
+			this->dataGridView2->Location = System::Drawing::Point(245, 18);
+			this->dataGridView2->Name = L"dataGridView2";
+			this->dataGridView2->Size = System::Drawing::Size(406, 387);
+			this->dataGridView2->TabIndex = 3;
 			// 
-			// button1
+			// textBox2
 			// 
-			this->button1->Font = (gcnew System::Drawing::Font(L"Microsoft Uighur", 15.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
-				static_cast<System::Byte>(0)));
-			this->button1->Location = System::Drawing::Point(259, 370);
-			this->button1->Name = L"button1";
-			this->button1->Size = System::Drawing::Size(127, 51);
-			this->button1->TabIndex = 1;
-			this->button1->Text = L"Обчислити";
-			this->button1->UseVisualStyleBackColor = true;
-			this->button1->Click += gcnew System::EventHandler(this, &MyForm::button1_Click);
+			this->textBox2->Location = System::Drawing::Point(23, 190);
+			this->textBox2->Multiline = true;
+			this->textBox2->Name = L"textBox2";
+			this->textBox2->Size = System::Drawing::Size(170, 25);
+			this->textBox2->TabIndex = 2;
+			// 
+			// textBox1
+			// 
+			this->textBox1->Location = System::Drawing::Point(23, 123);
+			this->textBox1->Multiline = true;
+			this->textBox1->Name = L"textBox1";
+			this->textBox1->Size = System::Drawing::Size(170, 25);
+			this->textBox1->TabIndex = 1;
 			// 
 			// button2
 			// 
@@ -145,30 +169,7 @@ namespace Project3 {
 			this->button2->TabIndex = 0;
 			this->button2->Text = L"Обчислити";
 			this->button2->UseVisualStyleBackColor = true;
-			// 
-			// textBox1
-			// 
-			this->textBox1->Location = System::Drawing::Point(23, 123);
-			this->textBox1->Multiline = true;
-			this->textBox1->Name = L"textBox1";
-			this->textBox1->Size = System::Drawing::Size(170, 25);
-			this->textBox1->TabIndex = 1;
-			// 
-			// textBox2
-			// 
-			this->textBox2->Location = System::Drawing::Point(23, 190);
-			this->textBox2->Multiline = true;
-			this->textBox2->Name = L"textBox2";
-			this->textBox2->Size = System::Drawing::Size(170, 25);
-			this->textBox2->TabIndex = 2;
-			// 
-			// dataGridView2
-			// 
-			this->dataGridView2->ColumnHeadersHeightSizeMode = System::Windows::Forms::DataGridViewColumnHeadersHeightSizeMode::AutoSize;
-			this->dataGridView2->Location = System::Drawing::Point(245, 18);
-			this->dataGridView2->Name = L"dataGridView2";
-			this->dataGridView2->Size = System::Drawing::Size(406, 387);
-			this->dataGridView2->TabIndex = 3;
+			this->button2->Click += gcnew System::EventHandler(this, &MyForm::button2_Click);
 			// 
 			// MyForm
 			// 
@@ -180,9 +181,9 @@ namespace Project3 {
 			this->Text = L"MyForm";
 			this->tabControl1->ResumeLayout(false);
 			this->tabPage1->ResumeLayout(false);
+			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->dataGridView1))->EndInit();
 			this->tabPage2->ResumeLayout(false);
 			this->tabPage2->PerformLayout();
-			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->dataGridView1))->EndInit();
 			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->dataGridView2))->EndInit();
 			this->ResumeLayout(false);
 
@@ -214,5 +215,56 @@ namespace Project3 {
 		}
 		delete[] arr;
 	}
+private: System::Void button2_Click(System::Object^ sender, System::EventArgs^ e) {
+	int rows = Convert::ToInt32(textBox1->Text);
+	int cols = Convert::ToInt32(textBox2->Text);
+
+	// Створюємо матрицю
+	std::vector<std::vector<int>> matrix(rows, std::vector<int>(cols));
+
+	Random^ rand = gcnew Random();
+
+	dataGridView1->Rows->Clear();
+	dataGridView1->Columns->Clear();
+
+	// Створюємо колонки
+	for (int j = 0; j < cols; j++) {
+		dataGridView1->Columns->Add("Col" + j, "Col " + (j + 1));
+	}
+
+	int minVal = 0;
+	bool firstElement = true;
+
+	for (int i = 0; i < rows; i++) {
+		std::vector<int> rowVector;
+
+		for (int j = 0; j < cols; j++) {
+			int num = rand->Next(-100, 100);
+			rowVector.push_back(num);
+
+			// Ручний пошук мінімуму (без <algorithm>)
+			if (firstElement) {
+				minVal = num;
+				firstElement = false;
+			}
+			else {
+				// Використовуємо Math::Abs (вбудований у .NET)
+				if (Math::Abs(num) < Math::Abs(minVal)) {
+					minVal = num;
+				}
+			}
+		}
+
+		matrix[i] = rowVector;
+
+		// Вивід у таблицю
+		dataGridView1->Rows->Add();
+		for (int j = 0; j < cols; j++) {
+			dataGridView1->Rows[i]->Cells[j]->Value = matrix[i][j];
+		}
+	}
+
+	MessageBox::Show("Найменший за модулем елемент: " + minVal, "Результат");
+}
 };
 }
